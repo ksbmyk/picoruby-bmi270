@@ -376,7 +376,7 @@ class BMI270
   # Each chunk is preceded by the word-based internal write address.
   def load_config_file
     config = CONFIG_FILE
-    size = config.bytesize
+    size = config.size
     offset = 0
     while offset < size
       chunk = config[offset, CONFIG_CHUNK_SIZE]
